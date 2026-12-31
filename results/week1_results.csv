@@ -1,0 +1,2 @@
+C,test_size,random_state,accuracy,f1_macro
+1.0,0.2,42,0.9722222222222222,0.9709618874773139

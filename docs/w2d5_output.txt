@@ -1,0 +1,2 @@
+X shape: (891, 25), y shape: (891,)
+Pipeline ran successfully
